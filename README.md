@@ -6,6 +6,7 @@ I mostly write C and C++ on Windows: drivers, process internals, and tools that 
 
 **[Hadal](https://github.com/BaxterWolf/Hadal)**: a Tailscale-only remote for Windows. Screen streaming, touchpad, files and power control from an Android phone. C++ service and tray app, Kotlin app, fuzzed with libFuzzer and ASan.
 
+**[Kollapse](https://github.com/BaxterWolf/Kollapse)**: terminal module player and tracker. Support for 39 different formats, full pattern editor and online module search from Modland.
 #### Tools
 
 ![C](https://img.shields.io/badge/C-555?style=flat-square&logo=c&logoColor=white)
